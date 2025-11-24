@@ -391,9 +391,4 @@ A: Hex uses all 16 patterns (0-9, A-F). BCD only uses patterns 0-9, with 10 of 1
 ← Previous: [Chapter 9 - Floating Point](../ch9_floating_point_representation/) | Next: [Chapter 11 - Coding Schemas](../ch11_coding_schemas/) →
 
 ---
-
-## Authorship
-Authored by Maxwell Hauser on November 19, 2025
-
-## License
-MIT License
+<!-- License moved to dedicated LICENSE file -->
